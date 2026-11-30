@@ -1,0 +1,16 @@
+PROCUREMENT AND PURCHASING POLICY
+
+-- Purchase Approval Thresholds --
+
+Purchases up to 5,000 dollars require manager approval. Purchases between 5,000 and 25,000 dollars require director approval. Purchases between 25,000 and 100,000 dollars require vice president approval, and purchases above 100,000 dollars require Chief Financial Officer approval.
+All purchases above 25,000 dollars require three competitive quotes unless a sole-source justification is approved by procurement.
+
+-- Vendor Onboarding --
+
+New vendors must complete security, financial and compliance due diligence before a purchase order is issued. Vendors handling personal data require a data processing agreement and a security review by the information security team.
+Purchase orders are mandatory for all spend above 2,500 dollars. Invoices without a purchase order are returned to the supplier.
+
+-- Corporate Cards and Expenses --
+
+Corporate card spend is limited to 10,000 dollars per transaction. Receipts must be submitted within 30 days through the expense system, and expenses are reimbursed within 10 business days of approval.
+Air travel, hotels and meals must follow the travel policy. Alcohol is reimbursable only for approved client entertainment with a director present.

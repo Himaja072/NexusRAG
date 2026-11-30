@@ -1,0 +1,11 @@
+department,role,level,approved_headcount,cost_center,annual_budget_usd
+Engineering,Senior Engineer,Band 7,24,CC-4100,3840000
+Engineering,Staff Engineer,Band 8,6,CC-4100,1200000
+Product,Product Manager,Band 7,5,CC-4200,900000
+Sales,Account Executive,Band 6,18,CC-5100,2700000
+Finance,Financial Analyst,Band 5,4,CC-6100,520000
+HR,People Partner,Band 6,3,CC-7100,390000
+
+notes
+"The approved FY2025 headcount plan adds 60 net new roles, taking total headcount from 2,840 to 2,900 by December 2025. Engineering accounts for 30 of the new roles, with hiring concentrated in the platform and data teams."
+The plan assumes 8 percent voluntary attrition and a 4.5 percent merit increase budget effective 1 April 2025. Contractor spend is capped at 1.8 million dollars and requires Chief Financial Officer approval above that level.

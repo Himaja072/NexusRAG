@@ -1,0 +1,26 @@
+[
+  {
+    "username": "alice",
+    "display_name": "Alice (Employee)",
+    "role": "employee",
+    "password_hash": "pbkdf2_sha256$210000$742c09fb1dab8bf02fe92c62b5600f1d$de7ffb2ee5506f757e379013e494c35d6816b115ab95a73bea1353b30ebe96f3"
+  },
+  {
+    "username": "hana",
+    "display_name": "Hana (HR Partner)",
+    "role": "hr",
+    "password_hash": "pbkdf2_sha256$210000$9afebb7e8d0e350343b2f19d5f55aae6$64c0d1a022183b52e767e80e761742651a747c3807ec5632625a327d5da04433"
+  },
+  {
+    "username": "frank",
+    "display_name": "Frank (Finance Analyst)",
+    "role": "finance",
+    "password_hash": "pbkdf2_sha256$210000$073ee5a4a066a06d214685a274d6a03b$ae99b76f0914c668bec7788db52a11534711523378a17fe004138b2cbe3d21b9"
+  },
+  {
+    "username": "admin",
+    "display_name": "Ada (Platform Admin)",
+    "role": "admin",
+    "password_hash": "pbkdf2_sha256$210000$91779622552aea21eb01f0d3d362c506$6052398bdd02d7d9c7c22a29c9a150f62ed8b0baa3ee3327b8e0a2011461120c"
+  }
+]

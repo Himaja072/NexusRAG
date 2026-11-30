@@ -1,0 +1,178 @@
+[
+  {
+    "file": "acme_annual_report_2024.pdf",
+    "doc_id": "acme-annual-2024",
+    "title": "Acme Corporation Annual Report 2024",
+    "department": "company",
+    "classification": "public",
+    "doc_date": "2024-03-15",
+    "headings": [
+      "Financial Highlights",
+      "Segment Performance",
+      "Regional and Customer Metrics",
+      "Operating Expenses and Workforce",
+      "Capital Allocation and Outlook",
+      "Risk Factors"
+    ],
+    "ocr_expected": false
+  },
+  {
+    "file": "northwind_annual_report_2023.pdf",
+    "doc_id": "northwind-annual-2023",
+    "title": "Northwind Traders Annual Report 2023",
+    "department": "company",
+    "classification": "public",
+    "doc_date": "2024-02-20",
+    "headings": [
+      "Year in Review",
+      "Business Segments",
+      "Supply Chain and Sustainability",
+      "Outlook"
+    ],
+    "ocr_expected": false
+  },
+  {
+    "file": "globex_holdings_10k_2024.pdf",
+    "doc_id": "globex-10k-2024",
+    "title": "Globex Holdings Form 10-K 2024",
+    "department": "company",
+    "classification": "public",
+    "doc_date": "2025-02-14",
+    "headings": [
+      "Item 7 - Management Discussion",
+      "Item 8 - Financial Statements",
+      "Item 1 - Business",
+      "Item 1A - Risk Factors"
+    ],
+    "ocr_expected": false
+  },
+  {
+    "file": "initech_annual_report_2022.pdf",
+    "doc_id": "initech-annual-2022",
+    "title": "Initech Software Annual Report 2022",
+    "department": "company",
+    "classification": "public",
+    "doc_date": "2023-03-30",
+    "headings": [
+      "Results of Operations",
+      "Liquidity",
+      "Strategy"
+    ],
+    "ocr_expected": false
+  },
+  {
+    "file": "hr_policy_manual_2024.pdf",
+    "doc_id": "hr-policy-2024",
+    "title": "Acme HR Policy Manual 2024 (Confidential)",
+    "department": "hr",
+    "classification": "confidential",
+    "doc_date": "2024-01-08",
+    "headings": [
+      "Leave and Time Off",
+      "Compensation Bands",
+      "Remote and Hybrid Work",
+      "Performance and Conduct",
+      "Separations and Severance"
+    ],
+    "ocr_expected": false
+  },
+  {
+    "file": "it_security_handbook.docx",
+    "doc_id": "it-security-handbook",
+    "title": "Acme IT Security Handbook",
+    "department": "engineering",
+    "classification": "internal",
+    "doc_date": "2024-06-01",
+    "headings": [
+      "Identity and Passwords",
+      "Network and Remote Access",
+      "Devices and Data Handling",
+      "Phishing and Incident Response",
+      "Acceptable Use"
+    ],
+    "ocr_expected": false
+  },
+  {
+    "file": "finance_month_end_close.txt",
+    "doc_id": "finance-close-checklist",
+    "title": "Finance Month-End Close Checklist (Confidential)",
+    "department": "finance",
+    "classification": "confidential",
+    "doc_date": "2024-10-01",
+    "headings": [
+      "Close Calendar",
+      "Approval Thresholds",
+      "Project Bluebird Budget",
+      "Revenue Recognition"
+    ],
+    "ocr_expected": false
+  },
+  {
+    "file": "headcount_plan_2025.csv",
+    "doc_id": "headcount-plan-2025",
+    "title": "FY2025 Headcount Plan (Confidential)",
+    "department": "finance",
+    "classification": "confidential",
+    "doc_date": "2024-11-15",
+    "headings": [
+      "Planning Notes"
+    ],
+    "ocr_expected": false
+  },
+  {
+    "file": "board_minutes_q3_2024.pdf",
+    "doc_id": "board-minutes-q3-2024",
+    "title": "Board of Directors Minutes Q3 2024 (Confidential)",
+    "department": "executive",
+    "classification": "confidential",
+    "doc_date": "2024-09-12",
+    "headings": [
+      "Strategic Review",
+      "Financial Review",
+      "People and Succession"
+    ],
+    "ocr_expected": false
+  },
+  {
+    "file": "employee_handbook.md",
+    "doc_id": "employee-handbook",
+    "title": "Acme Employee Handbook",
+    "department": "company",
+    "classification": "public",
+    "doc_date": "2024-01-15",
+    "headings": [
+      "Welcome and Our Values",
+      "Benefits Overview",
+      "Working Hours and Travel",
+      "Code of Conduct"
+    ],
+    "ocr_expected": false
+  },
+  {
+    "file": "procurement_policy.txt",
+    "doc_id": "procurement-policy",
+    "title": "Procurement and Purchasing Policy",
+    "department": "company",
+    "classification": "internal",
+    "doc_date": "2024-04-02",
+    "headings": [
+      "Purchase Approval Thresholds",
+      "Vendor Onboarding",
+      "Corporate Cards and Expenses"
+    ],
+    "ocr_expected": false
+  },
+  {
+    "file": "facilities_badge_memo_scanned.pdf",
+    "doc_id": "facilities-badge-memo",
+    "title": "Facilities Badge and Visitor Memo (Scanned)",
+    "department": "company",
+    "classification": "internal",
+    "doc_date": "2024-05-20",
+    "headings": [
+      "Badge Policy",
+      "Visitors and Contractors"
+    ],
+    "ocr_expected": true
+  }
+]

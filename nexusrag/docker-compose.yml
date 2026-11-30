@@ -1,0 +1,31 @@
+services:
+  api:
+    build: .
+    image: nexusrag:local
+    command: uvicorn nexusrag.api.main:app --host 0.0.0.0 --port 12001
+    ports:
+      - "12001:12001"
+    environment:
+      NEXUSRAG_AUTH_SECRET: ${NEXUSRAG_AUTH_SECRET:-dev-only-change-me}
+      NEXUSRAG_LLM_PROVIDER: ${NEXUSRAG_LLM_PROVIDER:-offline}
+      NEXUSRAG_OPENAI_API_KEY: ${NEXUSRAG_OPENAI_API_KEY:-}
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:12001/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 90s
+
+  ui:
+    build: .
+    image: nexusrag:local
+    command: streamlit run ui/app.py --server.port 12000 --server.address 0.0.0.0 --server.headless true
+    ports:
+      - "12000:12000"
+    environment:
+      NEXUSRAG_API_URL: http://api:12001
+    depends_on:
+      api:
+        condition: service_healthy

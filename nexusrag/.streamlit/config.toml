@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#4f8bf9"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f7f9"
+textColor = "#111827"
+
+[server]
+enableAgentApi = true
+# Serves files from ./static at /app/static/<name>, used for downloadable artifacts.
+enableStaticServing = true
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,21 @@
+FINANCE MONTH-END CLOSE CHECKLIST (CONFIDENTIAL)
+
+-- Close Calendar --
+
+The month-end close must be completed by business day 5. Sub-ledgers are locked at 18:00 on business day 2, and all manual journal entries require a supporting schedule and a second-level approval.
+The controller reviews the close pack on business day 4 and the Chief Financial Officer signs the attestation on business day 5 before results are released to the audit committee.
+
+-- Approval Thresholds --
+
+Journal entries below 25,000 dollars require controller approval. Entries between 25,000 and 250,000 dollars require Chief Financial Officer approval. Entries above 250,000 dollars require both the Chief Financial Officer and the audit committee chair.
+Accruals without an invoice must be reversed in the following period. Prepaid expenses are amortised monthly and reconciled quarterly.
+
+-- Project Bluebird Budget --
+
+The Project Bluebird data platform programme has an approved capital budget of 4.2 million dollars for fiscal 2025, spread across infrastructure (2.6 million) and implementation services (1.6 million). Spend is tracked against purchase order ZQ-8842.
+Payments above 500,000 dollars for Project Bluebird require treasury sign-off and are settled by wire to the vendor account recorded in the treasury management system. Bank details must be verified by call-back before any change is processed.
+
+-- Revenue Recognition --
+
+Subscription revenue is recognised ratably over the contract term. Implementation fees are recognised as services are delivered, using percentage of completion where milestones are defined.
+Deferred revenue is reconciled to the billing system on business day 3. Any variance above 10,000 dollars must be explained in the close pack.

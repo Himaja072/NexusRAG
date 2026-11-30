@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.artifacts/
+data/index/
+*.egg-info/
+build/
+dist/
+.streamlit/secrets.toml
+.coverage
+htmlcov/
+ui/static/nexusrag.zip
